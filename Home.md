@@ -6,4 +6,4 @@ Welcome to the Termination wiki!
 
 [Our story](https://github.com/Fred-Barclay/Termination/wiki/History)
 
-[Known Bugs](https://github.com/Fred-Barclay/Termination/wiki/Known-Bugs)
+[Known Issues](https://github.com/Fred-Barclay/Termination/wiki/Known-Issues)
