@@ -11,4 +11,4 @@ https://github.com/Fred-Barclay/Termination/issues/32
   transition: opacity 500ms;
 }
 ```
-Not sure how to edit your stylesheet? From inside Atom, it's as simple as selecting "Stylesheet" from the Edit menu. 
+Not sure how to edit your stylesheet? From inside Atom, it's as simple as selecting "Stylesheet" from the File menu. 
